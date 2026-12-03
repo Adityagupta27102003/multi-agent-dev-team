@@ -1,0 +1,6 @@
+# Minimal image the tester agent uses to run generated code with no network access.
+# Build once:  docker build -t devteam-sandbox -f Dockerfile.sandbox .
+FROM python:3.12-slim
+RUN pip install --no-cache-dir pytest==8.* && useradd -m runner
+USER runner
+WORKDIR /work
