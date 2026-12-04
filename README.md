@@ -4,6 +4,8 @@
 
 A team of AI agents that takes a feature request and delivers **working, tested Python code**. An **architect** writes the spec, a **coder** implements it with tests, a **tester** actually runs the test suite in a sandbox, and a **reviewer** checks the code against the acceptance criteria. Failures and review comments go back to the coder until the work passes. A **human approval gate** can be added before anything is written to disk.
 
+Example output:
+
 ```text
 $ python -m devteam "Build a library for parsing and evaluating arithmetic expressions with + - * / and parentheses" --human
 
